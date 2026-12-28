@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#060910">
+
+  <title>PROJECT ECHO</title>
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="brand">ECHO<span>//</span>VISION</div>
+    <div class="system-status" id="systemStatus">
+      <span class="status-dot"></span> OFFLINE
+    </div>
+  </header>
+
+  <main>
+
+    <section class="intro">
+      <p class="eyebrow">COMPUTER VISION EXPERIMENT 001</p>
+
+      <h1>FACE<span> TRACKING</span></h1>
+
+      <p class="description">
+        Real-time face detection powered by machine learning.
+      </p>
+    </section>
+
+    <section class="scanner">
+
+      <div class="scanner-top">
+        <span>FRONT CAMERA</span>
+        <span id="scanStatus">AWAITING INPUT</span>
+      </div>
+
+      <div class="camera-stage">
+
+        <video id="camera" autoplay muted playsinline></video>
+
+        <canvas id="overlay"></canvas>
+
+        <div class="camera-message" id="cameraMessage">
+          <div class="crosshair">+</div>
+          <p>CAMERA OFFLINE</p>
+          <small>AWAITING INITIALIZATION</small>
+        </div>
+
+        <div class="corner top-left"></div>
+        <div class="corner top-right"></div>
+        <div class="corner bottom-left"></div>
+        <div class="corner bottom-right"></div>
+
+      </div>
+
+      <div class="readouts">
+
+        <div class="readout">
+          <small>FACES DETECTED</small>
+          <strong id="faceCount">00</strong>
+        </div>
+
+        <div class="readout">
+          <small>CONFIDENCE</small>
+          <strong id="confidence">--</strong>
+        </div>
+
+        <div class="readout">
+          <small>POSITION</small>
+          <strong id="position">--</strong>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="controls">
+
+      <button id="startButton">
+        INITIALIZE SCANNER
+      </button>
+
+      <button id="stopButton" disabled>
+        STOP SCANNER
+      </button>
+
+    </section>
+
+    <section class="activity">
+      <div class="activity-heading">SYSTEM ACTIVITY</div>
+      <p id="activityLog">System waiting for initialization...</p>
+    </section>
+
+    <p class="notice">
+      Camera access is requested only when you start scanning.
+      Processing happens in your browser. No video recording or
+      identity recognition is performed.
+    </p>
+
+    <footer>
+      PROJECT ECHO · LOCAL VISION SYSTEM · VERSION 1.0
+    </footer>
+
+  </main>
+
+  <script src="./script.js"></script>
+
+</body>
+</html>
